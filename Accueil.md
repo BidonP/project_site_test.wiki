@@ -8,11 +8,11 @@
 
 Extrait de code :
 ```C
-/* Read program arguments */    
-res = parse_args(&args, argc, argv);
+    /* Read program arguments */    
+    res = parse_args(&args, argc, argv);
 
-/* Read input file */
-res = parse_input_file(args.input_stream, &container);
+    /* Read input file */
+    res = parse_input_file(args.input_stream, &container);
 ```
 
 ***
